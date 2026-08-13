@@ -51,7 +51,7 @@ void runAppWithFConsole(
       runApp(
         ConsoleWidget(
           options: ConsoleOptions(
-            displayMode: ConsoleDisplayMode.Always,
+            displayMode: ConsoleDisplayMode.None,
           ),
           child: app,
         ),
